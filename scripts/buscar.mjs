@@ -1,13 +1,12 @@
 // Robot de la Patria Milagro: busca noticias, las clasifica con Claude
-// y deja cada noticia relevante como un "issue" pendiente de aprobación.
+// y publica solo en la bitácora las relevantes (sin aprobación manual ni correos).
 // Node 22+, sin dependencias externas.
 import fs from "node:fs/promises";
+import { publicar, aplicarIndicadores } from "./publicar.mjs";
 
-const REPO = process.env.GITHUB_REPOSITORY;          // "usuario/repositorio"
-const GH_TOKEN = process.env.GITHUB_TOKEN;
 const API_KEY = process.env.ANTHROPIC_API_KEY;
 const MODEL = process.env.CLAUDE_MODEL || "claude-sonnet-5";
-const DIAS_ATRAS = Number(process.env.DIAS_ATRAS || 3);
+const DIAS_ATRAS = Number(process.env.DIAS_ATRAS || 2);
 const MAX_NOTICIAS = Number(process.env.MAX_NOTICIAS || 60);
 const LOTE = 15;
 
@@ -151,77 +150,13 @@ async function clasificar(lote) {
   throw new Error("La API de Claude no respondió después de varios intentos.");
 }
 
-async function github(ruta, opciones = {}) {
-  const r = await fetch(`https://api.github.com/repos/${REPO}${ruta}`, {
-    ...opciones,
-    headers: { Authorization: `Bearer ${GH_TOKEN}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "content-type": "application/json", ...(opciones.headers || {}) }
-  });
-  if (!r.ok && r.status !== 422) throw new Error(`GitHub ${ruta}: ${r.status} ${(await r.text()).slice(0, 200)}`);
-  return r.status === 204 ? null : r.json();
-}
-
-async function asegurarEtiquetas() {
-  const existentes = new Set(((await github("/labels?per_page=100")) || []).map(l => l.name));
-  const etiquetas = [
-    ["pendiente", "FBCA04", "Noticia encontrada por el robot, esperando revisión"],
-    ["aprobar", "2E7D32", "Publicar en la bitácora"],
-    ["rechazar", "B71C1C", "No publicar"]
-  ];
-  for (const [name, color, description] of etiquetas) {
-    if (!existentes.has(name)) await github("/labels", { method: "POST", body: JSON.stringify({ name, color, description }) });
-  }
-}
-
-const TIPOS = new Set(["norma", "anuncio", "dato", "analisis", "resultado"]);
-const ESTADOS = new Set(["anunciado", "en_ejecucion", "cumplido", "retrasado", "sin_informacion"]);
-const NOMBRES = ["General", "Colombia sin trabas", "Talento para el futuro", "Energía para crecer", "Más inversión y oportunidades", "Liberar el capital"];
-
-async function crearPendiente(noticia, c) {
-  const mision = Number.isInteger(c.mision) && c.mision >= 0 && c.mision <= 5 ? c.mision : 0;
-  const registro = {
-    mision,
-    fecha: /^\d{4}-\d{2}-\d{2}$/.test(noticia.fecha) ? noticia.fecha : hoyBogota(),
-    titulo: String(c.titulo || noticia.titular).slice(0, 140),
-    resumen: String(c.resumen || "").slice(0, 800),
-    tipo: TIPOS.has(c.tipo) ? c.tipo : "anuncio",
-    estado: ESTADOS.has(c.estado) ? c.estado : "sin_informacion",
-    fuente: noticia.medio.slice(0, 120),
-    url: noticia.url,
-    indicador: c.indicador && typeof c.indicador.id === "string" && typeof c.indicador.valor === "number" ? c.indicador : null
-  };
-  const body = [
-    `**Misión ${mision}: ${NOMBRES[mision]}**  ·  confianza ${c.confianza || "sin dato"}`,
-    "",
-    `**Titular original:** ${noticia.titular}`,
-    `**Medio:** ${noticia.medio || "sin dato"}  ·  **Fecha:** ${noticia.fecha || "sin dato"}`,
-    `**Enlace:** ${noticia.url}`,
-    "",
-    `> ${registro.resumen || "(sin resumen)"}`,
-    registro.indicador ? `\n⚠️ Propone actualizar el indicador **${registro.indicador.id}** a **${registro.indicador.valor}** (${registro.indicador.periodo || "periodo sin dato"}). Verifíquelo en la fuente antes de aprobar.` : "",
-    "",
-    "---",
-    "**Para publicar:** agregue la etiqueta `aprobar`.  **Para descartar:** agregue la etiqueta `rechazar`.",
-    "Si quiere corregir algo, edite este mensaje y cambie el bloque de abajo antes de aprobar.",
-    "",
-    "```json",
-    JSON.stringify(registro, null, 2),
-    "```"
-  ].join("\n");
-  const titulo = `[M${mision}] ${registro.titulo}`.slice(0, 250);
-  const issue = await github("/issues", { method: "POST", body: JSON.stringify({ title: titulo, body, labels: ["pendiente"] }) });
-  return issue?.html_url;
-}
-
 async function main() {
   if (!API_KEY) throw new Error("Falta el secreto ANTHROPIC_API_KEY en el repositorio.");
-  if (!GH_TOKEN || !REPO) throw new Error("Este script debe correr dentro de GitHub Actions.");
 
   const datos = JSON.parse(await fs.readFile("datos/datos.json", "utf8"));
   const vistos = JSON.parse(await fs.readFile("datos/vistos.json", "utf8"));
   const urlsVistas = new Set([...(vistos.urls || []), ...datos.hitos.map(h => h.url).filter(Boolean)]);
   const titulosVistos = new Set([...(vistos.titulos || []), ...datos.hitos.map(h => normalizar(h.titulo))]);
-
-  await asegurarEtiquetas();
 
   const encontradas = await buscarNoticias();
   const nuevas = [];
@@ -235,18 +170,21 @@ async function main() {
   }
   console.log(`Noticias nuevas para clasificar: ${nuevas.length}`);
 
-  let creadas = [];
+  const candidatos = [];
+  const propuestas = Array.isArray(vistos.propuestas) ? vistos.propuestas : [];
   for (let i = 0; i < nuevas.length; i += LOTE) {
     const lote = nuevas.slice(i, i + LOTE);
     let resultados;
     try { resultados = await clasificar(lote); }
-    catch (e) { console.error(`Lote ${i / LOTE + 1} sin clasificar (se reintentará mañana): ${e.message}`); continue; }
+    catch (e) { console.error(`Lote ${i / LOTE + 1} sin clasificar (se reintentará en la próxima corrida): ${e.message}`); continue; }
     for (const c of resultados) {
       const n = lote[c.idx];
       if (!n) continue;
       if (c.relevante && c.confianza !== "baja") {
-        try { const url = await crearPendiente(n, c); if (url) creadas.push(`- [M${c.mision}] ${c.titulo} — ${url}`); }
-        catch (e) { console.error(`No se pudo crear el pendiente "${n.titular}": ${e.message}`); continue; }
+        candidatos.push({ ...c, titulo: c.titulo || n.titular, fecha: n.fecha, fuente: n.medio, url: n.url });
+        const ind = c.indicador;
+        if (ind && typeof ind.id === "string" && Number.isFinite(Number(ind.valor)))
+          propuestas.push({ id: ind.id, valor: Number(ind.valor), periodo: String(ind.periodo || ""), fecha: n.fecha || hoyBogota(), confianza: c.confianza, fuente: n.medio, url: n.url });
       }
     }
     // Solo se marcan como vistas las noticias de lotes que Claude sí clasificó
@@ -254,11 +192,16 @@ async function main() {
     await sleep(1000);
   }
 
-  const recortar = (set) => [...set].slice(-3000);
-  await fs.writeFile("datos/vistos.json", JSON.stringify({ urls: recortar(urlsVistas), titulos: recortar(titulosVistos) }, null, 1) + "\n");
+  const publicados = publicar(datos, candidatos);
+  const cambiosInd = aplicarIndicadores(datos, propuestas);
+  if (publicados.length || cambiosInd.length) await fs.writeFile("datos/datos.json", JSON.stringify(datos, null, 2) + "\n");
 
-  await resumenPaso(`## Robot Patria Milagro — ${hoyBogota()}\n\nNoticias encontradas: ${encontradas.length}. Nuevas: ${nuevas.length}. Pendientes creados: ${creadas.length}.\n\n${creadas.join("\n")}`);
-  console.log(`Pendientes creados: ${creadas.length}`);
+  const recortar = (set) => [...set].slice(-3000);
+  await fs.writeFile("datos/vistos.json", JSON.stringify({ urls: recortar(urlsVistas), titulos: recortar(titulosVistos), propuestas: propuestas.slice(-300) }, null, 1) + "\n");
+
+  const lista = publicados.map(p => `- [M${p.mision}] ${p.titulo} (${p.fuente})`).join("\n");
+  await resumenPaso(`## Robot Patria Milagro — ${hoyBogota()}\n\nNoticias encontradas: ${encontradas.length}. Nuevas: ${nuevas.length}. Publicadas: ${publicados.length}.${cambiosInd.length ? `\n\nIndicadores actualizados: ${cambiosInd.join(", ")}` : ""}\n\n${lista}`);
+  console.log(`Publicadas: ${publicados.length}. Indicadores: ${cambiosInd.join(", ") || "sin cambios"}`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

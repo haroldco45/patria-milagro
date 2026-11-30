@@ -1,16 +1,16 @@
 # Seguimiento a la Patria Milagro
 
-Bitácora ciudadana de las cinco misiones del Decreto 1373 de 2026. Un robot busca noticias todos los días, Claude las clasifica y usted aprueba cuáles se publican.
+Bitácora ciudadana de las cinco misiones del Decreto 1373 de 2026. Un robot busca noticias cada 30 minutos, Claude las clasifica y las relevantes se publican solas. No hay que aprobar nada ni llegan correos.
 
 ## Cómo funciona
 
-1. **6:00 a. m. (hora de Colombia):** el robot `Buscar noticias` revisa Google Noticias con búsquedas fijas.
-2. Descarta las noticias que ya revisó y manda las nuevas a Claude, que decide si son relevantes, a qué misión pertenecen y redacta un resumen neutral.
-3. Cada noticia relevante queda como un **issue** con la etiqueta `pendiente`. GitHub le avisa por correo y en la app de GitHub.
-4. Usted abre el pendiente, mira el enlace y agrega la etiqueta **`aprobar`** o **`rechazar`**.
-5. Si aprueba, el robot `Aplicar decisión` agrega el registro a `datos/datos.json`, cierra el pendiente y la página pública se actualiza sola en uno o dos minutos.
+1. **Cada 30 minutos** el robot `Buscar noticias` revisa Google Noticias con búsquedas fijas.
+2. Descarta lo que ya revisó y manda lo nuevo a Claude, que decide si es relevante, a qué misión pertenece y redacta un resumen neutral.
+3. Lo relevante (confianza alta o media) se agrega a `datos/datos.json`, sin repetidos: si otro medio ya publicó la misma noticia en los últimos 4 días, no se vuelve a poner.
+4. **Indicadores:** solo se actualizan cuando al menos 2 medios distintos, con confianza alta, traen la misma cifra para el mismo periodo.
+5. La página lee los datos directo de GitHub, así que se ve lo nuevo apenas el robot lo guarda. Los commits del robot llevan `[skip netlify]` para no gastar créditos de Netlify.
 
-Si un pendiente propone actualizar un indicador (por ejemplo, el PIB de un trimestre nuevo), al aprobarlo también se actualiza ese indicador. Verifique la cifra en la fuente antes.
+**Quitar o corregir un registro:** edite `datos/datos.json` en GitHub y borre o cambie ese bloque.
 
 ## Instalación (una sola vez)
 
@@ -20,13 +20,12 @@ Si un pendiente propone actualizar un indicador (por ejemplo, el PIB de un trime
 3. **Permisos del robot:** Settings → Actions → General → Workflow permissions → marque *Read and write permissions* y guarde.
 4. **Active la página:** Settings → Pages → Source: *Deploy from a branch*, rama `main`, carpeta `/ (root)`. La dirección queda como `https://haroldco45.github.io/patria-milagro/`.
 5. **Pruebe el robot:** pestaña Actions → *Buscar noticias* → *Run workflow*. Al terminar, revise la pestaña Issues.
-6. **Notificaciones:** en el repositorio, botón *Watch* → *All Activity*, para que le lleguen los pendientes al correo. En el celular, la app de GitHub permite poner la etiqueta en pocos toques.
 
 ## Ajustes opcionales
 
 - **Modelo:** por defecto usa `claude-sonnet-5`. Para cambiarlo, cree una variable (no secreto) `CLAUDE_MODEL` en Settings → Secrets and variables → Actions → Variables.
 - **Búsquedas:** edite la lista `BUSQUEDAS` en `scripts/buscar.mjs`.
-- **Hora:** edite el `cron` en `.github/workflows/buscar-noticias.yml` (está en UTC; Colombia es UTC−5).
+- **Frecuencia:** edite el `cron` en `.github/workflows/buscar-noticias.yml`.
 - **Valoración de cada misión y nuevos indicadores:** edite `datos/datos.json` directamente en GitHub.
 - **Firma:** el texto del pie de página está al final de `index.html`.
 
