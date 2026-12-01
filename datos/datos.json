@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "hitos": [
     {
       "creadoEn": "2026-09-16T12:00:08-05:00",
@@ -9732,6 +9732,90 @@
       "fuente": "CAMBIO Colombia",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOFc2d2pKbmExZktFaHdEcl9ESmx0U1RUYzBYdUVZZVZXRU1raU1yV1lwekFwOEc5dkVQSGtFQ3ZNV2FOSHRGWTRxQ21mY0dFZUxfOXBTd1pZcWdSUHBtTHNfZVBDM2dnMEdvU28xZXV0ZTR3dGV0Vl9xb0NDYjZqOW1UX3ZiVzJXTnpJVkRHX1B5aURaa19RNnJzdHRydw?oc=5",
       "creadoEn": "2026-11-30T10:53:34-05:00"
+    },
+    {
+      "id": "auto-20261130-mk",
+      "mision": 4,
+      "fecha": "2026-11-30",
+      "titulo": "Análisis compara la economía heredada de Petro con la meta de crecimiento del 6% de De la Espriella",
+      "resumen": "Según el titular, el medio analiza la situación económica dejada por el gobierno anterior frente a la meta de crecimiento del PIB del 6% prometida por De la Espriella.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "La Silla Vacía",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX19neDh3MVluSS1XN2M4ZHc5NF9ZVTVxdE1oS1o4M3dQTS1CRVNKV0x3M1M5NlpjUDFwQmhPN3BTV1pKSnFBN2J4Q2dsbWY3QUZtbzB5U2JocmJlWjlhX1djRkowRDFhaUxkd0pqQVE0R2RURkFVUC0zdndTRV9MT3dfeVlIckJZY3I2dE9nTG9sZm03WE9OV1N6eHJjOHBNcVY4OW1fRDFaQTh0ZXFYbjRoVjN4ZkJ6N2c?oc=5",
+      "creadoEn": "2026-12-01T01:43:36-05:00"
+    },
+    {
+      "id": "auto-20261130-ml",
+      "mision": 3,
+      "fecha": "2026-11-30",
+      "titulo": "Importaciones de gas alcanzan récord histórico del 43,4% de la oferta nacional",
+      "resumen": "El Tiempo reportó que las importaciones de gas en Colombia llegaron a su nivel más alto, representando el 43,4% de la oferta nacional en noviembre.",
+      "tipo": "dato",
+      "estado": "sin_informacion",
+      "fuente": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX2l6QjF2X0txeDVLWWI5WlNNa2VJazJwTmhBeEg4WEhBV3MydjlUdXNSZGdwQlBVQ01wbXJGSGpJQUpvN3ktUkhORFZzTzRpbl84VU1CZExxdG5tRHR3cWRBMEhHVHc3QjVVSnBJQlBZQ0JienRpQjNVbWtzMVo0VUtsbXFGM2hjeENkY0dnekNIYjNqOU90SW95WHFuSFJ3ckxMN1RFb2pNYnNvUTNzR2lvMVUyVkRicEVSQXdYb2hodXlTU0xIdEx5RU9tQnltdUMtTFdPU1JNYnJhak1WNmFFam0waUM5SFRYZWF3alfSAfYBQVVfeXFMTlNiR3pvNXZUanhnbTFscXlfaXp5U2tUVHhNQzhEQkpvSmw0UnN4SUMzSGdoUkt4NU1zbDBOT0VzTnBLNzlMME5hZFd6d3JyTXVFRVdVOFo3R0c4ekxhYkFrVWxEeWFqb1dNUkpyX01ueU5KRC1WcUU1eUcyQXZUZ2NvQUdXeXFlYklKd0htVkVmazY0UmFZWlh3Y0VFbmE4dFBYTlk5YWZrVkJ3blp3SHZmWWNCYzRGM1V5aXJ4dkFjbVdrcHNLZUJBRXNJZ0NLak9ORzRGUmhyQ01TMWhyQzJaY2ZZVnBrMndFYkZDdzBwejRZc1R3?oc=5",
+      "creadoEn": "2026-12-01T01:43:36-05:00"
+    },
+    {
+      "id": "auto-20261130-mm",
+      "mision": 5,
+      "fecha": "2026-11-30",
+      "titulo": "Restrepo destaca cierre financiero del proyecto La Dorada–Chiriguaná",
+      "resumen": "El vicepresidente José Manuel Restrepo señaló que se logró el cierre financiero de un proyecto que no se había concretado en cuatro años.",
+      "tipo": "resultado",
+      "estado": "cumplido",
+      "fuente": "Revista Semana",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQ0lDdjZRNDlIVHRfQkpjMEd0bC1zU2RYYlB6LXFkRHQxN0Y0c1gxVFUtbmFoRFlQYVJQUlJnTXBMODlPY2pwNnVITTJEdmpTUmo4bGg5UEs3MkJ3QVJUUEY2YS1IWV9BY0tLbWFKa1hWUTNLSmhZazBwUXY5TTRjTVM4ZUVQemJTZUwtLWU1Um9kOWt3aDJPUU5DWmRPMHhBV0NaLXAyeDZ1aW5WWHh3SFFvcnNtTGwxRFRfb29xUzhYN0Z6cUlSbHBXaHo1TlR0SDJJN1RWbkxjdE9CRXRVTnI2ajNkVC1XcHhmM0poaEpZbDJUVlhpcnFvbDV1eVJTaDRsNU1WUkctd1VwUHfSAZMCQVVfeXFMUHVlcklDc2N4S20tRjJ4aU5hbUxRcnR1ZXdLaXVEU09LYVpSM3RrMlp3eTYwSWZpbk54a1RIbkNCUWUwUE9qOVdNX1IyX3ZXZlVsNTU4RDdjVjNBVDZmWTVZLUEtbVVvaFFDUlV1b0hPcW5oeTVtdHVvTVFDV0JrNUFwclhiaEFZN0FuX0N0S3Q3a21MMElVSndYNlJSbDZ6aTd6M29IZ1Y3UUN0U0xPQUdwaE8xVUhHN1I3SWEwRklDM0pzWG9FWXpLZllmSGpVNk42a2pNRDNlSGpsNEk5eDVtX3o4UkhpSThPb3l4RFF2U180cTFEN3VOUy14YVNiWDdYNzRtaGNackM0S0NvQjE3MDA?oc=5",
+      "creadoEn": "2026-12-01T01:43:36-05:00"
+    },
+    {
+      "id": "auto-20261130-mo",
+      "mision": 0,
+      "fecha": "2026-11-30",
+      "titulo": "ANDI se reúne con el vicepresidente por propuesta de $48,8 billones en la Ley de Rescate",
+      "resumen": "Según el titular, gremios empresariales de la ANDI se reunieron con el vicepresidente para ajustar una propuesta de $48,8 billones enmarcada en la Ley de Rescate.",
+      "tipo": "anuncio",
+      "estado": "anunciado",
+      "fuente": "Portafolio.co",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRjhTU3dRUkRRcmk3aUpYWVB0cHRTdlB0akVTaExoUFFGVGtKajFpcWZ5Vk5mNEdEX1M2bGFIQkZmR21VSl9PM3dtQWVMS1dTU3UxVGM5eUZFc0dGVGlEeFFwcHZDSFN5SlU0WC1OWGc0TlNlSTQtek5PSXJrdUpteDY0azVXbENZbWJXZU9IakJGUy1qSlUyNnd5ZjZ2V0pPb0p3YTFkdmthTU1LV1BoNDNYZDJkNVQxUDVmUDdpTFVIdm5GTExGVXFsajRwNkxvX25mU1VoUTlPdTk4WnZYMW0wVkZKd9IB6wFBVV95cUxPcnRVb0Vubm1RMXE3MHNha3kzOUtaN0hYVzBoeklZZDliaUsydnE4R2c3UURfek1XSkxEdzZLMVhGRzhaODY2SmxhQzhyUmpZZHFqWUVEcm03TmgzODg1VnNkUDdBWDE2SnZTbXpYanFMZ0kwWGRlUXhlREg0MXY4cUlqemV5UnpLdW8tZ3k4UmdQelBIMGNKZmZrSkJqWmluaUNqaEF0TnYyQXBrWkc5QWJXN0VvQWJaYW5EMFFpOGlEWmNtbDc4V0dKY0ZwT0d4Sm0xV1p1ZEZIY1B0bDk4cm5oTjhYdnJySGlz?oc=5",
+      "creadoEn": "2026-12-01T01:43:36-05:00"
+    },
+    {
+      "id": "auto-20261130-mp",
+      "mision": 0,
+      "fecha": "2026-11-30",
+      "titulo": "Nariño presenta aportes regionales a las Bases del Plan Nacional de Desarrollo dentro de Patria Milagro",
+      "resumen": "Según el titular, la región de Nariño hizo aportes a las Bases del Plan Nacional de Desarrollo 2026-2030 en el marco del programa Patria Milagro.",
+      "tipo": "anuncio",
+      "estado": "en_ejecucion",
+      "fuente": "Página10",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc3NwUGd3cEtMS2tsYm5WOHVUaWlLaW9JdjZITTh2ZTNUeHhLUmY5b0FEeWlWNmU3RDM2R3Y4aHNGcHE5cEFsTFZ2blI4V0FIQm9TMHg4X0VoRW9RUzl3Rll4S1VDTHNKRThoRVhqeUVIenZCV0xqLVBiSW5GLTVTekFuSW12U3g4dnRCVHY5TFg3R0dkMlBkUFI5bEZZLWNmSVJyQm9IdEdmY0UwUkVyWjRPTEJUVWF3bHN4Q1NycDJldjk5bE9tQVhiOA?oc=5",
+      "creadoEn": "2026-12-01T01:43:36-05:00"
+    },
+    {
+      "id": "auto-20261130-mq",
+      "mision": 5,
+      "fecha": "2026-11-30",
+      "titulo": "Críticas a la Milagro Week por inversiones, tierras y proyectos mineros",
+      "resumen": "Medios reportan cuestionamientos sobre inversiones, tierras y proyectos mineros ligados a la Milagro Week, a lo que el Gobierno respondió.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzREdDRxZkRaUGhLVVBaZXRFSEFoOWh3NmlqUVVCNHZjc0hOMEZweW5XN20tVm10cWtjZFNLZ2U3ZS1CaEtDWFRxR3F5Mm1LWU94Ty1SQXA3c19DWjI0TEFiRktCWm5VeXBVRHZTeG5nakhQLXpSZjlybzdnbGhqLTUzSVpXQXJUSy00a3FHMW0xd00zcTE4X1RxREPSAZwBQVVfeXFMUEM0RHQ0cWZEWlBoS1VQWmV0RUhBaDlodzZpalFVQjR2Y3NITjBGcHluVzdtLVZtdHFrY2RTS2dlN2UtQmhLQ1hUcUdxeTJtS1lPeE8tUkFwN3NfQ1oyNExBYkZLQlpuVXlwVUR2U3huZ2pIUC16UmY5cm83Z2xoai01M0laV0FyVEstNGtxRzFtMXdNM3ExOF9UcURD?oc=5",
+      "creadoEn": "2026-12-01T01:43:36-05:00"
+    },
+    {
+      "id": "auto-20261201-mn",
+      "mision": 5,
+      "fecha": "2026-12-01",
+      "titulo": "Opinión defiende la realización de Milagro Week",
+      "resumen": "Un artículo de opinión defiende el evento Milagro Week, parte del banco de proyectos de inversión del Gobierno.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "ELHERALDO.CO",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWRjZXpHWHNKbU5zM3dvV2dMZUtrXzdlVkJIVjQ0RlhMYnpZNmVjMXBhUk40OVE1Q2hyTmV5THp5eE14X1B5TkpqQmgzblRBZlQxQ2pGcTFid3k1enVjLUl1Z29kdFFRV1RLWlFrbExXOHNhZmxrUzFwUnh0QW5UM2V1M2pQNXBJYzVv?oc=5",
+      "creadoEn": "2026-12-01T01:43:36-05:00"
     }
   ],
   "indicadores": [
