@@ -10320,6 +10320,42 @@
       "fuente": "El Tiempo",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRkJxaUgzWWZ1X2YwMWVqVXdsbTlUNGRJaEpzTDJlang1NXpNOWVPYXJqUl9LeUhLNE04cWE0N25rVnJrOE5NdG5tQjNUTGp1N2VqSUNLbUctc3hjcHNhNXF1OXctMS1vQkxOV3dWNGpNV2hsbFA4ZUFuZTBJYnJPTU5jeGdmQmpUQldtemFydUVUN3dKbXdiNzl6Nk9qbVVnWjlZTTB3UzRXN2ZMYVhERFZYVElFeFJ0X0d6elUxTVJQMm1ab0lIREVtRHoxOGdQbHRIR2xnWmlYY3JldmU3ektfVmxjWDhrdXdmNHRsNjlSQ25lQS16eGRtOXJlUdIBgwJBVV95cUxPZDg0a1I2VnZ5Z1ZpeHpZMmZvZ3NxUzE4QS1KR1drQV9HUEtpMUl4bjY4M1BRdDVrVVhKd1JiLVA4bzQtMHI1M1Vac1Mxd3RJd1FuUnl2SHUxOXJMcFdad1Z6QzVfWXU4RGFnVkZKa2dfRVY4bmNfOWxWV051Si0tYzF6UkxBTWhpRkRlTExLM1RNTnhGMjllbzNMSXBsLXVEZ3NZX0VXUXhTbDlCQXNncUlIR0lUcUV2akRoZlZOX0thWnVwX1E0NTk2SHJJeVZCSVRpa0VXd1RCUmRxM0xtZEktR1FfdG13SDNZUlVOY1B4QWZ0eGdqcEc5Z0wyeHZvRUxV?oc=5",
       "creadoEn": "2026-12-04T09:04:46-05:00"
+    },
+    {
+      "id": "auto-20261204-nx",
+      "mision": 3,
+      "fecha": "2026-12-04",
+      "titulo": "Anuncian posible inversión de EE. UU. en centros de datos en Colombia",
+      "resumen": "Según el titular, se reporta una inversión estadounidense relacionada con centros de datos en Colombia, vinculada a la política energética y tecnológica del Gobierno.",
+      "tipo": "anuncio",
+      "estado": "sin_informacion",
+      "fuente": "Impacto TIC",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanB0dG9qdlpMY2JBVktHM1dwZWxaRG1kOERrcUpIQS1lU1ZTOG5TMEw5b0FpRGh4dUV5eVQ1SEZPSVRXNU5sOHV6WVBMc1Z0QVh1TnhaU3dJT3B4cVRfVjM0UUFseEdTN004MWNBMWl2d2MwaU50M2dyOHg4aEJoOTdQTQ?oc=5",
+      "creadoEn": "2026-12-04T16:57:51-05:00"
+    },
+    {
+      "id": "auto-20261204-ny",
+      "mision": 5,
+      "fecha": "2026-12-04",
+      "titulo": "Críticas por posible alza al 40% en renta de empresas tras Milagro Week",
+      "resumen": "El Colombiano señala una contradicción entre las promesas de inversión de Milagro Week y un posible aumento del impuesto de renta a empresas al 40%.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3lEOVM5RldmMFdkYWc5MWNwMHJqT25Cdi1IRV9Na20yZ3FYRVgxdmZxcHpzcDlRcHdBRzFJWDNmSHUxSmh3QXZ5bWRBU2xnX2pMSjRNNzZGZ0ZpaHNIMC1lcFRZLWVaeFJxMjBBV0VLbElfWGc3OGRZaW1uY3BKTFBtS3pRcklEMmRGRGRqTm5wai1yckhzYWhoSzk0ODV3SlQwem1US0ZRYXgyejY2MUxxRk5WeXhCY1dtTtIBwgFBVV95cUxPTUk0N080ZEl1S3lwd0IxcVFWanhMclppVE85WmR5em5HS2hQcUZ4LXpzWkstNFBPcGR2dmk2WS1ZeWNRSmpHUnZZSEdTVGZ1eEo2MnU5YVU4cU1RbDhrTjJqeDhSR041ZXFsVXRYeFZKY1FiM0c3VVRkZEluRE5KWmZaLWcwUUxNYUROZWlMdDl2MEFyNzdOUjk0RWt3TW96VlpKUjJHM1BfU0RGZnpMelYxNW5zR09wd2tTc3B0ZnF2Zw?oc=5",
+      "creadoEn": "2026-12-04T16:57:51-05:00"
+    },
+    {
+      "id": "auto-20261204-nz",
+      "mision": 4,
+      "fecha": "2026-12-04",
+      "titulo": "Restrepo atribuye a la política de Gobierno alza de 19,1% en exportaciones de octubre",
+      "resumen": "El vicepresidente José Manuel Restrepo señaló que el aumento de 19,1% en las exportaciones de octubre responde a la política del Gobierno.",
+      "tipo": "dato",
+      "estado": "sin_informacion",
+      "fuente": "IFM Noticias",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOERobkJRdTVfMW5HSV9aTjR2ZDA2MnFKZDNYYnNfVlN1eW5CT19SQXh6WEYxRkhXMHRLcW5OR1RiYS1qam1ILTZsOTR0V3pRLVlPdFVtZDlEUVZxNmdBRXBSRmxPSEUtWlBiR2hoRHY5Vk0yZ1Q1QlV1ckZNTXRmRXFRbnN2dS10dGRaZ0ktRWgtZ2duR2lIcXRjanFtc3ZtWXVSMnMxbVRvd21uV1FvdEtqeFE?oc=5",
+      "creadoEn": "2026-12-04T16:57:51-05:00"
     }
   ],
   "indicadores": [
