@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "hitos": [
     {
       "creadoEn": "2026-09-16T12:00:08-05:00",
@@ -10200,6 +10200,102 @@
       "fuente": "EL INFORMADOR - Santa Marta, Colombia",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNalRIS3F2RHlQWjhtd0l0VmlDVEEyNGUxRFBfX1FySTFYZkFtOW9yYWx6RjR6ODk0ZXNlTkVBZ2doSWhiOE9JTURaQnpINE41Nk1NY183NVVDOGdDWE4wTGhHalFOMm1QTEZTM3dXZ0NaWi11ald4NXZ2emp4OEJ1OWhYLTRMY00wTUpUZHp0UFFyemZCM3JDN1JxMV9pN0x1VThGVjluU3VKRDBXdXhxOHQ1VkFpbmtfN3dhYmg0Z1dGM3FkNm9kekE2RkktUEtRaVlQZktZS0NYbVY5VTRWZFZ2WnVfTEVvMURlTHRpcw?oc=5",
       "creadoEn": "2026-12-02T23:15:12-05:00"
+    },
+    {
+      "id": "auto-20261202-nr",
+      "mision": 3,
+      "fecha": "2026-12-02",
+      "titulo": "Análisis advierte sobre riesgo de apagón por grietas financieras y operativas",
+      "resumen": "Un análisis especial de IFM Noticias señala riesgos financieros y operativos que amenazan el suministro eléctrico en Colombia.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "IFM Noticias",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSll6LWVKM1plTlNOeE43RnlZQk1qRTBHak56eTcxSTJMbktZdnhDVWNsWm8wTXI2dEMtcURtZ0dYUTRyRzZ6cjRzUHVCREdVZ3luRDFFNzR3N2pYWlhlbVpmdnhNdHEzeHd6X1RzWmlkUmRFVHdvNHF5U25LM3dOVjNOTTdPUkVNb1ZOamhScVBtaUJmX2c2TmVpdnE0RTk2dlJGVlBoVUg5UlRXNThqV29oOVE3bUN3T3EzTzlGUVNIQUdvMUswd2VjVHp5TF9VeHQ5TEEwZlJuMnJRbWt2cEpuRjZ0TEVRVTk0Xzh3eWlpdklMR3BFMHJQLTdZTFFwMUF3enhuU2lycU5CbjRDOWZQTldzdmFfaVM0TVdqaDM?oc=5",
+      "creadoEn": "2026-12-04T00:31:28-05:00"
+    },
+    {
+      "id": "auto-20261202-nu",
+      "mision": 3,
+      "fecha": "2026-12-02",
+      "titulo": "EE.UU. destinará más de US$13,5 millones a proyectos de minería y energía en Colombia",
+      "resumen": "Estados Unidos anunció fondos para financiar proyectos energéticos y mineros en Colombia.",
+      "tipo": "anuncio",
+      "estado": "anunciado",
+      "fuente": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ2FncHhhNVh2OFRNQVlGR3lPemdpT1BNV1k5ZndySzJvYldxcTB1a21WbTBqb0I4UGNVcnRJNG1xV0xycGgzenJJQUFyR2FaTDdkSnd5dVBweVBIaWJFM2JON0hBSDRyLW1saGpZam9haDF0LXRWR3ptYTR3TVFoMUNJLWczb0RkNXRUN0J0OEZBT05WVEQtTkJpRUXSAZwBQVVfeXFMUE1ZS2RGMHY2ZWZNUVFMMnVjS1ZwY01Uem90U05sQllVZ2NJc3p1UXhqeVpWdlM1TFN1UjVNZmxlZGFQc3pna3NWcG5OaHJUZFlyN1dKdHp4M2RJczVrOURSYUFsTUJmZGZud2JmYW8ycEtpNDFjelhrZzFnN2doOGwyNmdyTUtGSTRkQW1kSHJ4cEpFX0NiTUVWSGZm?oc=5",
+      "creadoEn": "2026-12-04T00:31:28-05:00"
+    },
+    {
+      "id": "auto-20261203-nn",
+      "mision": 4,
+      "fecha": "2026-12-03",
+      "titulo": "Mesa de expertos del PND analiza proyectos para llevar el PIB al 6%",
+      "resumen": "Una mesa de expertos del Plan Nacional de Desarrollo evalúa propuestas para priorizar 2.495 proyectos por $566,9 billones con el fin de elevar el crecimiento económico al 6%.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "Departamento Nacional de Planeación",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbzhGbmNaek5Xb0RNRWVZdG85UjdQeS1qdTZDRjhwWmNCRjFTcGVRLXR5NVJNN2FxX2FoYlM2czdSbUhIX3ZKbWRLc21VVlFtNzJ1WFVkNmVHenJNbW5UWmRZZWZ5TWZCdmNtNHpYTzl5MHdzQmJTTlBsNzlvZTJJWm1JOFltenA1OXdKZlJPOG5sTWltRjl4OVJmaVM4X1lzRnNzUUJpM2sySnFVZldOMy1wWkF2d1lac0djWjBnRzVSOWdSWWZQeDFSdHJ1eFFXSHY5TGl3TTl2aTNHeV9Femp0U2hLYkdP?oc=5",
+      "creadoEn": "2026-12-04T00:31:28-05:00"
+    },
+    {
+      "id": "auto-20261203-no",
+      "mision": 4,
+      "fecha": "2026-12-03",
+      "titulo": "Restrepo destaca crecimiento del 19% en exportaciones colombianas",
+      "resumen": "El vicepresidente José Manuel Restrepo celebró un aumento del 19% en las exportaciones del país, calificándolo como señal de mayor competitividad.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaW5uTFBRNG53MUNScmtMeV9ER2N6bFpua2hGbi15YnpYQ1dGaWp0cW44UVNOazVYX09sY1NpSEhHdmttYXB6Z0d2ajZzanoyRGNrUC1Nc1JqYjJpTEFfVHlLZ0JjZEtQQUNpLTh6VUVsUjFzR1g2SGljbHBvODVEU1QwSzg2MzlnMGJzNjdnTUVrc2NURENnUTRPZ3JTRGRETkZON1JaS0pnaDFoa3hZc3ZUME5UeHg4clktQ1J1TjhQMmdfZm5pN3A5RkNBWkYwZktDN1lMaThSTnMxejFJV2dTRDZ0Tlc0UnfSAYQCQVVfeXFMTURGakZYMWh0VURkMHZ4NTRZZk80bmZGOHdTUlVaVjBCS3E3LVZXRklOeXJsRDE0WGpESWhCWU15dXpiaWtDSE9hZ0szLU80Q19lN1RLeHZTUVlGVWFfRVh2NGhvcHNtdnd4dFhfNmVmTUR6RnRmOEZHdGk0X2RST19GNzRjbktBVVEzNmRrRlVfQmtfRVdfcVN3SGU0QUVmY1R5cUxTZ3FGNWpIcXM5UmYyQjJHTWp0X1hrS1JyR3hjS2UtTWt5TkltYkhoVkY4SkEzY1l6ZEVzeEQzVEFrRlRiUGYwS2lvM25Ub2ZIa1h2U3IzUVdrR2tyVjN2Y3E2Wmh0Rzc?oc=5",
+      "creadoEn": "2026-12-04T00:31:28-05:00"
+    },
+    {
+      "id": "auto-20261203-np",
+      "mision": 3,
+      "fecha": "2026-12-03",
+      "titulo": "UPME proyecta 18 nodos para dar a Colombia reservas de combustibles de 30 días",
+      "resumen": "La UPME plantea la creación de 18 nodos para que Colombia alcance 30 días de autonomía en combustibles, ante la falta de reservas estratégicas.",
+      "tipo": "anuncio",
+      "estado": "anunciado",
+      "fuente": "Surtidores LATAM",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWG0yUTVZek9idWNWNjJwZGV5a29UZDdSdXV1V3lEZnBNUXhhQXE1VXJBZW5FUExFNk5MLWpadi1Fa010UVBKVnYtSHBJTDktdFY3X29mcDAxODE5N3VLMUIzRXU2TGthU3A1MWEwRnJKdng5czBINFZUZW9aQ09RQ290bmM3ZFhOY1FZ?oc=5",
+      "creadoEn": "2026-12-04T00:31:28-05:00"
+    },
+    {
+      "id": "auto-20261203-nq",
+      "mision": 3,
+      "fecha": "2026-12-03",
+      "titulo": "Gobierno anuncia cambio en prestación del servicio de luz para evitar racionamiento",
+      "resumen": "Según el titular, el Gobierno anunció un cambio en la prestación del servicio eléctrico en Colombia para evitar un racionamiento.",
+      "tipo": "anuncio",
+      "estado": "anunciado",
+      "fuente": "Revista Semana",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQnotY2YyQ2VqZHRmaE9FM0s5anlBRFUwaUVMaC1wRUpTV2lQUzV5X2s2bDJ4ZUVuVEduRU4tYm9qazdLYTN2UVNhWER1NWNqZ1EtRUEzWkxsUGl2YmFzbWRCaGVVYlVBMlVSanVfMkstUWZ2M0xIbEtKOVJuWXRpeV9qX0s2QzRfUjJ1NmcyZWhfZ2xvYU1KSHc4QUs2WUE2MkFFeVM1OW43ZEphdGwwbmFYWGFBQWlHaWRvZG1KMEN0b1ZFWVctbEpVOWNtUnlrUjJZMllhcUxIZFNsM184dHFIV0RSQjluemdhetIB8gFBVV95cUxOLUFsZWlxODBUTmJWNjlIbzNUWnNsX3gyelVib2Nab0FrUkphNFNraXV6TDMtQjVlVE5QN3RkQXlmZE8zd3d5Tm9rOFV4VnJzdmlmRjJqR3lYV0lxUWhnd1JydGphSzhnY0JuektkSXktSmdfUlppTjQtVFczTUp0OXdsaHhYRE41MkRMRHhvMTlLVnNrWmVkdlNJYlV5NTYtY21XV2hPMUNJMjUyOGxEYXdjTlEzU2xCMkw0VmpnV240QXk3LUhPY28yRjdHVWgwdldHTWpVak1DdUotUlFXMGxKelFvaUQzS1NuMTUwRmtBZw?oc=5",
+      "creadoEn": "2026-12-04T00:31:28-05:00"
+    },
+    {
+      "id": "auto-20261203-ns",
+      "mision": 3,
+      "fecha": "2026-12-03",
+      "titulo": "Colombia refuerza gestión energética frente a El Niño con seguimiento semanal",
+      "resumen": "El Gobierno fortalece la gestión energética ante El Niño mediante medidas y seguimiento semanal, según el medio.",
+      "tipo": "resultado",
+      "estado": "en_ejecucion",
+      "fuente": "BusinessCol.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOW9IbnBIYXB1bVRBR08wZFBHcmNMWGtrd3NYcEpUYl8wQzMtbnZPaHRFdERmZ21lTDN3UXNxY1lyNnc4c2NSdXZrNDBYU0FhYzZXVkxLVGphT2RXQlk4Qzh4RUh4bllZV2ZncEdqZnZkc2sxZFNyRUlIanI3YjdVX1ZqSldOMl84THk2bV85eXltbEU0SkJCTEJtbmo4ZDNMRGNXWXZxTE53QjJ3R3N0M0ljZ0xBUjRX?oc=5",
+      "creadoEn": "2026-12-04T00:31:28-05:00"
+    },
+    {
+      "id": "auto-20261203-nt",
+      "mision": 0,
+      "fecha": "2026-12-03",
+      "titulo": "La Silla Vacía analiza el programa Patria Milagro como 'distopía neoliberal'",
+      "resumen": "El medio La Silla Vacía publica un análisis crítico sobre el programa económico Patria Milagro del Gobierno.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "La Silla Vacía",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeEt1aUdOZHpwWGNCLWhTc2w2ZW1sS2ZucWNEd29mM3FwR3VFQ1VhUEJDZjduSVpRU1ZaVGFLRGdiTkYtWDhMSzlfempmWVdDUlVuTkxaWUN3by1FZ01QZFZvZTg4ZkFhT3FXbzZhd3lWbjBzckE1YUdsNFN2WjlzeFhOWHZWdjJPVk9zZGRreEM2Zmd3UE5QNks3THRPX1VsRURnaA?oc=5",
+      "creadoEn": "2026-12-04T00:31:28-05:00"
     }
   ],
   "indicadores": [
