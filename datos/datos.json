@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "hitos": [
     {
       "creadoEn": "2026-09-16T12:00:08-05:00",
@@ -10310,6 +10310,18 @@
       "creadoEn": "2026-12-04T00:31:28-05:00"
     },
     {
+      "id": "auto-20261203-o1",
+      "mision": 5,
+      "fecha": "2026-12-03",
+      "titulo": "Colombia cierra misión de inversión de CEAPI con 3.773 millones de dólares",
+      "resumen": "Según Notimérica, Colombia concretó una misión de inversión del CEAPI por 3.773 millones de dólares.",
+      "tipo": "resultado",
+      "estado": "cumplido",
+      "fuente": "Notimérica",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdk9FY2V1YkViWHpnWFo2VzJCaDFEMF9TV0JEYUd4N0U0b2FqSU1iWWd6UFBYUHFqYmQ2WVQxVG82NllJcll3cHNhbGE5bFRyUGxtT3A5N20zc2lhTENJZGtpX3YtcUJQa1EzejB5Mk1qU3lYS3B3V3FEbzMtYVNZT21DeVJJcXItMG1QWkptNF9IbXRWcWE3bExGWWxZV3MzRUwwcjQxSXhaRzdmQU9feHgyblZMaHFVMFE3TmpHeTlmUQ?oc=5",
+      "creadoEn": "2026-12-05T07:33:38-05:00"
+    },
+    {
       "id": "auto-20261204-nv",
       "mision": 3,
       "fecha": "2026-12-04",
@@ -10368,6 +10380,42 @@
       "fuente": "Forbes Colombia",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0NRQnY2cVBGTEdwZFZnNE4tOXdkcGdQZWpwNFQzY2JqMGY4MDYzTHZVbmdyNTJWdklJQ0prMGRGZzBWOFRjU0xkY0ZDOWc4aXlxckRXQVZJLVdoTm1abUFjZDUtZTFaYnYxT1JFNVp5UHpBcklySmVyQlVzVXJuRV9ITks4czlh?oc=5",
       "creadoEn": "2026-12-04T22:33:45-05:00"
+    },
+    {
+      "id": "auto-20261204-o3",
+      "mision": 3,
+      "fecha": "2026-12-04",
+      "titulo": "Centro de Investigación de Promigas define el futuro energético del país",
+      "resumen": "Según Revista Semana, el centro de innovación de Promigas analiza oportunidades de negocio en el sector energético.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "Revista Semana",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQlBHbU43cmFpQ3dJRURUakx1eDNRaENYQndONGJQU1hFMmJuTURyNVlkWll3dWpLYnZIZ3BnYW1SeDRHZ1EzNUtSU3lnNE5HRE1aRUZvRm1wRTNMeFZFSjRQalNaWlU0S0ZtQ3dNWmVBWnlFemVydlZDZmFHclRHd2psNzZuaXVZV01mLXItSy13MnRQZFpycG45N0o4cHN6dGN3UGpVSjFkWWdfMktRMndxcWVrMkc2SktlYVZ2MkJnblZHTXpZaXo5SFV4TDhqdXk4T1RKTFFOWkxCYUFONWhSa3RSTXE4M01iZDlxcHppSFh5UnBzLXd5MmvSAYICQVVfeXFMT3JUTGFrdWVxYkc0RE80dHV0NS03MDBpRVdidk1uYmxtNTlKa3VBcmpaMVdEM3lsV3RLRzZGRTR6MlJHX0hNSF9oc29BUS1UNk5HaHExVWVuYklWZjJaM29lWjZqMWZQUWxjWnZyZ1JfSzgxcFdpYzNxUFBFR2txdF9DdFZKZ19aaENicFVqTXhXQm1NT3JVQ081cEFFQjFnU0hjWWFBazZEaHF2c1ZzaVR3a0Q4SUhlNlJJN1ZvVGZxQkNlc2t1d096d0xGTVpiaHhtT3FNczNGZGFLcVQ4b2V3bUhYYWJSZVRjbktNNW1rWWxtbk1FLVRGUTZDUlRORmx3?oc=5",
+      "creadoEn": "2026-12-05T07:33:38-05:00"
+    },
+    {
+      "id": "auto-20261205-o2",
+      "mision": 0,
+      "fecha": "2026-12-05",
+      "titulo": "Columna de opinión analiza estrategia de mercadeo de Patria Milagro",
+      "resumen": "Según el titular, el artículo analiza el enfoque de comunicación y mercadeo del programa Patria Milagro de cara a 2027.",
+      "tipo": "analisis",
+      "estado": "sin_informacion",
+      "fuente": "LaRepublica.co",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSllyMHFvcThiZEFuQUk3TTc4cW5qeTN4cDhIaXJ5bm9YenMtanFFdF8yYVVvUDNRUmxQZUZhZGRmN1FfUmkzU1MtQzFkc29DNkI1cUlqbkJBZlZsSjFSVExLMEdnZkh0T09MVEpEbS1Sa0V1elRnTmxxcXF3bHh4WHVYQ0ZnN3BpVFFzbmZzUlBZZzlYd3Z2UHRYcVlWcF9JdUtsZXZVS3J4UXJpU1HSAa4BQVVfeXFMUEpZcjBxb3E4YmRBbkFJN003OHFuankzeHA4SGlyeW5vWHpzLWpxRXRfMmFVb1AzUVJsUGVGYWRkZjdRX1JpM1NTLUMxZHNvQzZCNXFJam5CQWZWbEoxUlRMSzBHZ2ZIdE9PTFRKRG0tUmtFdXpUZ05scXFxd2x4eFh1WENGZzdwaVRRc25mc1JQWWc5WHd2dlB0WHFZVnBfSXVLbGV2VUtyeFFyaVNR?oc=5",
+      "creadoEn": "2026-12-05T07:33:38-05:00"
+    },
+    {
+      "id": "auto-20261205-o4",
+      "mision": 4,
+      "fecha": "2026-12-05",
+      "titulo": "OCDE proyecta crecimiento del PIB colombiano de 1,8% para 2027",
+      "resumen": "La OCDE prevé que el PIB nacional crezca 1,8% el próximo año, según LaRepublica.co.",
+      "tipo": "dato",
+      "estado": "sin_informacion",
+      "fuente": "LaRepublica.co",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEtBbzRZODRaSWJPeTFuS1E4SlhQRGU2THY3ZEU3clBvRC1JY1hrU242STNlcGFNY1J0WnFEdUlacUY3TFZXcFlFZ3ZvVFMtQTNFNGFOTFBvWE80R1ZsLW1PYkZLSEJxbklENXBFLTBRQndwM3M0MHFzMHRLWHl4ZFROdFg0M1NhVjdOd0JGbEo3S2JtSUhrSGYyRjRsMUJUTlZZTWczUzNtMFBQ0gGsAUFVX3lxTE9US0FvNFk4NFpJYk95MW5LUThKWFBEZTZMdjdkRTdyUG9ELUljWGtTbjZJM2VwYU1jUnRacUR1SVpxRjdMVldwWUVndm9UUy1BM0U0YU5MUG9YTzRHVmwtbU9iRktIQnFuSUQ1cEUtMFFCd3AzczQwcXMwdEtYeXhkVE50WDQzU2FWN053QkZsSjdLYm1JSGtIZjJGNGwxQlROVllNZzNTM20wUFA?oc=5",
+      "creadoEn": "2026-12-05T07:33:38-05:00"
     }
   ],
   "indicadores": [
