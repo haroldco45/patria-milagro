@@ -10394,6 +10394,18 @@
       "creadoEn": "2026-12-05T07:33:38-05:00"
     },
     {
+      "id": "auto-20261204-o6",
+      "mision": 2,
+      "fecha": "2026-12-04",
+      "titulo": "Gobierno anuncia programa Matrícula FIRME en reemplazo de Matrícula Cero",
+      "resumen": "Según el titular, el programa Matrícula FIRME reemplazará a Matrícula Cero en la educación superior colombiana.",
+      "tipo": "anuncio",
+      "estado": "anunciado",
+      "fuente": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGZkSHBpWmZfSzI3X1hmRVRrcXVELUpJRlMzZlFFTTVad0lZMFd2aWlyTjdoUU9RS3hLVVRqMTc5NUIzSkxvRmRsYkNnMnM2bGIxV3B4Tm50WjhWc0Vya1V0N2JfZWZDaUJOOU1GUllNb1FCbG9DZTNudFRsZjVZTHAtV2tZSjVPVzVFMFZYZmpvTmZmTGhHRV85d3lMYUhPeTBLUS1vWUpWTlN4a2VNcEhEM0TSAcgBQVVfeXFMTmdQM0VZQTlONVhqU1JXRFFTdGlhcFJib0VlaGlVZlN6NURfN3ZCUHBEUWtoRDdCdmxreUFYelJJamw4ZXNST20zVEFBTkxOczF4ZC1xcXFpTVY3RUk0dEhBR2lGU3BET0M4a1BLUzRTcFNfNDdnamF3Yi1aa2RHQW03M3NucldHY1dFT3EwY3U2ZkxIal9SZ1JlaXF4TzNxSERQdnR3X21xMkVfV0lpMUxvb1dMczloTHdwN0Q2UExYSXYwcjBPc1k?oc=5",
+      "creadoEn": "2026-12-05T15:51:08-05:00"
+    },
+    {
       "id": "auto-20261205-o2",
       "mision": 0,
       "fecha": "2026-12-05",
@@ -10416,6 +10428,18 @@
       "fuente": "LaRepublica.co",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVEtBbzRZODRaSWJPeTFuS1E4SlhQRGU2THY3ZEU3clBvRC1JY1hrU242STNlcGFNY1J0WnFEdUlacUY3TFZXcFlFZ3ZvVFMtQTNFNGFOTFBvWE80R1ZsLW1PYkZLSEJxbklENXBFLTBRQndwM3M0MHFzMHRLWHl4ZFROdFg0M1NhVjdOd0JGbEo3S2JtSUhrSGYyRjRsMUJUTlZZTWczUzNtMFBQ0gGsAUFVX3lxTE9US0FvNFk4NFpJYk95MW5LUThKWFBEZTZMdjdkRTdyUG9ELUljWGtTbjZJM2VwYU1jUnRacUR1SVpxRjdMVldwWUVndm9UUy1BM0U0YU5MUG9YTzRHVmwtbU9iRktIQnFuSUQ1cEUtMFFCd3AzczQwcXMwdEtYeXhkVE50WDQzU2FWN053QkZsSjdLYm1JSGtIZjJGNGwxQlROVllNZzNTM20wUFA?oc=5",
       "creadoEn": "2026-12-05T07:33:38-05:00"
+    },
+    {
+      "id": "auto-20261205-o5",
+      "mision": 4,
+      "fecha": "2026-12-05",
+      "titulo": "PIB de Colombia creció 0,5 % en el tercer trimestre de 2026",
+      "resumen": "Según el titular, la economía colombiana creció apenas 0,5 % en el tercer trimestre de 2026 y la crisis del agro pondría en riesgo el cierre del año.",
+      "tipo": "dato",
+      "estado": "sin_informacion",
+      "fuente": "Diario La Libertad",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUUdHXzJrdTg5TTI0MWhqbEk3QzBJbktEeWZpYzN1X3I5ZW1DRFN3MExQaTZvWUw5djdVenBIZGFoWmh3ck43aWs0TlBBcm9XR3FGNTZLMVZqcUo1TUhGUDByN0xwbVBnam1xRWVTMExNNmFOSmRlZXYySjBhVE55c0l2MUpTWHZ3MTV3d2RpWndZa3Y1NlI1LXJjSzdma0hwS0cwbm5CcFBPLTl3eFk2RWVlTW41Vl9PdU5rV1IzTVlabldveDc5V0ZpcWtkSWY0cUVNNHBlQ3ZzdEVkbl8tLURTUXA?oc=5",
+      "creadoEn": "2026-12-05T15:51:08-05:00"
     }
   ],
   "indicadores": [
